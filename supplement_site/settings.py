@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-z(e8)=tf1up-lo&69jedfwnnvuu%%o0z*_12pegl+orlpl99qn
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['alphamind-dzkw.onrender.com', '127.0.0.1', 'localhost']
 
 
 # Application definition
