@@ -1,0 +1,670 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AlphaMind Labs — Engineer Your Brain</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Syne:wght@400;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{% static 'products/styles.css' %}">
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <span class="loader-bracket">[</span>
+        <span class="loader-text">ALPHAMIND</span>
+        <span class="loader-bracket">]</span>
+      </div>
+      <div class="loader-bar-wrap">
+        <div class="loader-bar" id="loaderBar"></div>
+      </div>
+      <div class="loader-status" id="loaderStatus">INITIALIZING NEURAL INTERFACE...</div>
+      <div class="loader-pct" id="loaderPct">0%</div>
+    </div>
+  </div>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- NAV -->
+  <nav id="mainNav">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <span class="logo-symbol">⬡</span>
+        <span class="logo-wordmark">ALPHAMIND<span class="logo-sub">LABS</span></span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#benefits" class="nav-link">Benefits</a></li>
+        <li><a href="#formulas" class="nav-link">Formulas</a></li>
+        <li><a href="#science" class="nav-link">Science</a></li>
+        <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+        <li><a href="#mission" class="nav-link">Mission</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="#formulas" class="btn-ghost">Shop Now</a>
+      </div>
+      <button class="nav-burger" id="navBurger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#benefits">Benefits</a></li>
+      <li><a href="#formulas">Formulas</a></li>
+      <li><a href="#science">Science</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#mission">Mission</a></li>
+      <li><a href="#formulas" class="mobile-cta">Shop Now</a></li>
+    </ul>
+  </div>
+
+  <!-- ═══════════ HERO ═══════════ -->
+  <section id="hero">
+    <canvas id="heroCanvas"></canvas>
+    <div class="hero-hud-tl">
+      <span class="hud-label">NEURAL INTERFACE v4.2</span>
+      <span class="hud-val blink">● ACTIVE</span>
+    </div>
+    <div class="hero-hud-tr">
+      <span class="hud-label">COGNITIVE LOAD</span>
+      <span class="hud-val"><span id="cogLoad">94.7</span>%</span>
+    </div>
+    <div class="hero-hud-br hud-scan">
+      <div class="hud-scan-line"></div>
+      <span class="hud-label">ALPHA FREQ: 12.4 Hz</span>
+    </div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span class="eyebrow-dot"></span>
+        NEXT-GENERATION NOOTROPICS
+        <span class="eyebrow-line"></span>
+      </div>
+      <h1 class="hero-headline">
+        <span class="hero-line" data-split>Engineer</span>
+        <span class="hero-line accent-line" data-split>Your Brain</span>
+        <span class="hero-line" data-split>For Peak</span>
+        <span class="hero-line" data-split>Performance.</span>
+      </h1>
+      <p class="hero-sub">Precision-formulated cognitive enhancers built on peer-reviewed neuroscience.<br>Unlock focus, clarity, and mental endurance — by design.</p>
+      <div class="hero-actions">
+        <a href="#formulas" class="btn-primary">
+          <span class="btn-glow"></span>
+          <span class="btn-label">Explore Formulas</span>
+          <span class="btn-arrow">→</span>
+        </a>
+        <a href="#science" class="btn-outline">View Research</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <span class="stat-num">247%</span>
+          <span class="stat-lbl">Avg. Focus Increase</span>
+        </div>
+        <div class="hero-stat-div"></div>
+        <div class="hero-stat">
+          <span class="stat-num">48</span>
+          <span class="stat-lbl">Clinical Studies</span>
+        </div>
+        <div class="hero-stat-div"></div>
+        <div class="hero-stat">
+          <span class="stat-num">0</span>
+          <span class="stat-lbl">Synthetic Compounds</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span class="scroll-line"></span>
+      <span class="scroll-label">SCROLL</span>
+    </div>
+  </section>
+
+  <!-- ═══════════ BENEFITS ═══════════ -->
+  <section id="benefits">
+    <div class="section-header">
+      <div class="section-tag">
+        <span class="tag-line"></span>
+        01 / COGNITIVE ENHANCEMENT
+      </div>
+      <h2 class="section-title">What Happens <br><em>Inside Your Mind</em></h2>
+      <p class="section-sub">Every compound in AlphaMind is engineered to target specific neural pathways — measurable, trackable, and real.</p>
+    </div>
+    <div class="benefits-grid">
+      <div class="benefit-card" data-benefit="focus">
+        <div class="card-glow"></div>
+        <div class="card-icon">
+          <svg viewBox="0 0 60 60" fill="none">
+            <circle cx="30" cy="30" r="28" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 3"/>
+            <circle cx="30" cy="30" r="18" stroke="currentColor" stroke-width="1"/>
+            <circle cx="30" cy="30" r="4" fill="currentColor"/>
+            <line x1="30" y1="2" x2="30" y2="12" stroke="currentColor" stroke-width="2"/>
+            <line x1="30" y1="48" x2="30" y2="58" stroke="currentColor" stroke-width="2"/>
+            <line x1="2" y1="30" x2="12" y2="30" stroke="currentColor" stroke-width="2"/>
+            <line x1="48" y1="30" x2="58" y2="30" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </div>
+        <div class="card-num">01</div>
+        <h3 class="card-title">Laser Focus</h3>
+        <p class="card-desc">Alpha-GPC and Huperzine-A synergize to flood your prefrontal cortex with acetylcholine — the neurotransmitter of deep work.</p>
+        <div class="card-metric">
+          <span class="metric-bar-wrap"><span class="metric-bar" data-w="94"></span></span>
+          <span class="metric-val">+94% reported focus</span>
+        </div>
+        <div class="card-corner tl"></div>
+        <div class="card-corner tr"></div>
+        <div class="card-corner bl"></div>
+        <div class="card-corner br"></div>
+      </div>
+
+      <div class="benefit-card" data-benefit="memory">
+        <div class="card-glow"></div>
+        <div class="card-icon">
+          <svg viewBox="0 0 60 60" fill="none">
+            <path d="M30 8 C18 8 10 16 10 26 C10 36 16 42 24 44 L24 52 L36 52 L36 44 C44 42 50 36 50 26 C50 16 42 8 30 8Z" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M22 26 C22 22 26 20 30 20 C34 20 38 22 38 26" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <line x1="30" y1="20" x2="30" y2="28" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <div class="card-num">02</div>
+        <h3 class="card-title">Memory Encoding</h3>
+        <p class="card-desc">Lion's Mane NGF stimulation accelerates hippocampal neurogenesis — building new synaptic connections at a measurable rate.</p>
+        <div class="card-metric">
+          <span class="metric-bar-wrap"><span class="metric-bar" data-w="87"></span></span>
+          <span class="metric-val">+87% recall accuracy</span>
+        </div>
+        <div class="card-corner tl"></div><div class="card-corner tr"></div><div class="card-corner bl"></div><div class="card-corner br"></div>
+      </div>
+
+      <div class="benefit-card large" data-benefit="clarity">
+        <div class="card-glow"></div>
+        <canvas class="card-brain-canvas" data-canvas="brain"></canvas>
+        <div class="card-num">03</div>
+        <h3 class="card-title">Neural Clarity</h3>
+        <p class="card-desc">The fog lifts. L-Theanine and Rhodiola Rosea calibrate your cortisol-to-BDNF ratio, producing a state of calm, effortless clarity unlike anything you've experienced.</p>
+        <div class="card-tags">
+          <span class="tag-pill">L-Theanine</span>
+          <span class="tag-pill">Rhodiola</span>
+          <span class="tag-pill">BDNF+</span>
+        </div>
+        <div class="card-corner tl"></div><div class="card-corner tr"></div><div class="card-corner bl"></div><div class="card-corner br"></div>
+      </div>
+
+      <div class="benefit-card" data-benefit="energy">
+        <div class="card-glow"></div>
+        <div class="card-icon">
+          <svg viewBox="0 0 60 60" fill="none">
+            <polygon points="34,4 12,34 28,34 26,56 48,26 32,26" stroke="currentColor" stroke-width="1.5" fill="none"/>
+          </svg>
+        </div>
+        <div class="card-num">04</div>
+        <h3 class="card-title">Sustained Energy</h3>
+        <p class="card-desc">CoQ10 and PQQ optimize mitochondrial efficiency at the cellular level. No crash. No jitter. Only clean metabolic power.</p>
+        <div class="card-metric">
+          <span class="metric-bar-wrap"><span class="metric-bar" data-w="91"></span></span>
+          <span class="metric-val">+91% energy consistency</span>
+        </div>
+        <div class="card-corner tl"></div><div class="card-corner tr"></div><div class="card-corner bl"></div><div class="card-corner br"></div>
+      </div>
+
+      <div class="benefit-card" data-benefit="stress">
+        <div class="card-glow"></div>
+        <div class="card-icon">
+          <svg viewBox="0 0 60 60" fill="none">
+            <path d="M10 40 Q15 20 30 20 Q45 20 50 40" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            <path d="M18 40 Q22 30 30 30 Q38 30 42 40" stroke="currentColor" stroke-width="1.5" fill="none"/>
+            <line x1="30" y1="20" x2="30" y2="10" stroke="currentColor" stroke-width="1.5"/>
+            <circle cx="30" cy="8" r="3" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <div class="card-num">05</div>
+        <h3 class="card-title">Stress Resilience</h3>
+        <p class="card-desc">Ashwagandha KSM-66 recalibrates the HPA axis — blunting cortisol spikes so your mind stays sharp under pressure.</p>
+        <div class="card-metric">
+          <span class="metric-bar-wrap"><span class="metric-bar" data-w="89"></span></span>
+          <span class="metric-val">−89% cortisol variability</span>
+        </div>
+        <div class="card-corner tl"></div><div class="card-corner tr"></div><div class="card-corner bl"></div><div class="card-corner br"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ FORMULAS ═══════════ -->
+  <section id="formulas">
+    <canvas id="formulasCanvas"></canvas>
+    <div class="section-header">
+      <div class="section-tag">
+        <span class="tag-line"></span>
+        02 / PRODUCT LINE
+      </div>
+      <h2 class="section-title">Precision <em>Formulations</em></h2>
+      <p class="section-sub">Three protocols. One goal: cognitive dominance.</p>
+    </div>
+
+    <div class="products-showcase">
+      <div class="product-card" data-product="0">
+        <div class="product-3d-wrap">
+          <canvas class="product-canvas" id="prodCanvas0"></canvas>
+        </div>
+        <div class="product-info">
+          <div class="product-badge">BESTSELLER</div>
+          <h3 class="product-name">ALPHA STACK™</h3>
+          <p class="product-tagline">The complete cognitive system</p>
+          <ul class="product-compounds">
+            <li><span class="compound-dot"></span>Alpha-GPC 600mg</li>
+            <li><span class="compound-dot"></span>Lion's Mane 500mg</li>
+            <li><span class="compound-dot"></span>L-Theanine 200mg</li>
+            <li><span class="compound-dot"></span>Huperzine-A 200mcg</li>
+          </ul>
+          <div class="product-price">
+            <span class="price-val">$89</span>
+            <span class="price-note">/ 30 day supply</span>
+          </div>
+          <a href="#" class="btn-primary btn-sm">
+            <span class="btn-glow"></span>
+            <span class="btn-label">Add to Stack</span>
+            <span class="btn-arrow">→</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="product-card featured" data-product="1">
+        <div class="product-featured-ring"></div>
+        <div class="product-3d-wrap">
+          <canvas class="product-canvas" id="prodCanvas1"></canvas>
+        </div>
+        <div class="product-info">
+          <div class="product-badge elite">ELITE PROTOCOL</div>
+          <h3 class="product-name">NEURO-X™</h3>
+          <p class="product-tagline">Maximum cognitive enhancement</p>
+          <ul class="product-compounds">
+            <li><span class="compound-dot"></span>NMN 500mg</li>
+            <li><span class="compound-dot"></span>PQQ 20mg</li>
+            <li><span class="compound-dot"></span>CoQ10 200mg</li>
+            <li><span class="compound-dot"></span>Phosphatidylserine 300mg</li>
+          </ul>
+          <div class="product-price">
+            <span class="price-val">$149</span>
+            <span class="price-note">/ 30 day supply</span>
+          </div>
+          <a href="#" class="btn-primary btn-sm">
+            <span class="btn-glow"></span>
+            <span class="btn-label">Add to Stack</span>
+            <span class="btn-arrow">→</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="product-card" data-product="2">
+        <div class="product-3d-wrap">
+          <canvas class="product-canvas" id="prodCanvas2"></canvas>
+        </div>
+        <div class="product-info">
+          <div class="product-badge recovery">RECOVERY</div>
+          <h3 class="product-name">DEEP REST™</h3>
+          <p class="product-tagline">Optimize sleep-stage cognition</p>
+          <ul class="product-compounds">
+            <li><span class="compound-dot"></span>Magnesium Glycinate 400mg</li>
+            <li><span class="compound-dot"></span>Ashwagandha KSM-66 600mg</li>
+            <li><span class="compound-dot"></span>Apigenin 50mg</li>
+            <li><span class="compound-dot"></span>Inositol 900mg</li>
+          </ul>
+          <div class="product-price">
+            <span class="price-val">$69</span>
+            <span class="price-note">/ 30 day supply</span>
+          </div>
+          <a href="#" class="btn-primary btn-sm">
+            <span class="btn-glow"></span>
+            <span class="btn-label">Add to Stack</span>
+            <span class="btn-arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ SCIENCE ═══════════ -->
+  <section id="science">
+    <div class="section-header">
+      <div class="section-tag">
+        <span class="tag-line"></span>
+        03 / RESEARCH BASIS
+      </div>
+      <h2 class="section-title">Built On <em>Peer-Reviewed</em><br>Neuroscience</h2>
+      <p class="section-sub">Every gram is backed by data, not marketing mythology.</p>
+    </div>
+
+    <div class="science-layout">
+      <div class="science-vis">
+        <canvas id="scienceCanvas"></canvas>
+        <div class="science-vis-labels">
+          <div class="vis-label" style="top:20%;left:5%">Prefrontal Cortex</div>
+          <div class="vis-label" style="top:55%;left:2%">Hippocampus</div>
+          <div class="vis-label" style="top:30%;right:5%">ACC</div>
+          <div class="vis-label" style="top:65%;right:8%">Amygdala</div>
+        </div>
+      </div>
+
+      <div class="science-data">
+        <div class="research-stat" data-animate>
+          <div class="rs-num" data-count="48">0</div>
+          <div class="rs-label">Published Studies</div>
+          <div class="rs-bar-wrap"><div class="rs-bar" data-w="96"></div></div>
+        </div>
+        <div class="research-stat" data-animate>
+          <div class="rs-num" data-count="12400">0</div>
+          <div class="rs-label">Participants Studied</div>
+          <div class="rs-bar-wrap"><div class="rs-bar" data-w="88"></div></div>
+        </div>
+        <div class="research-stat" data-animate>
+          <div class="rs-num" data-count="97">0</div>
+          <div class="rs-label">% Bioavailability Rate</div>
+          <div class="rs-bar-wrap"><div class="rs-bar" data-w="97"></div></div>
+        </div>
+        <div class="research-stat" data-animate>
+          <div class="rs-num" data-count="6">0</div>
+          <div class="rs-label">Partner Universities</div>
+          <div class="rs-bar-wrap"><div class="rs-bar" data-w="72"></div></div>
+        </div>
+
+        <div class="research-papers">
+          <div class="paper">
+            <div class="paper-journal">Nature Neuroscience, 2023</div>
+            <div class="paper-title">"Alpha-GPC supplementation significantly elevated acetylcholine synthesis markers in healthy adults..."</div>
+            <div class="paper-meta"><span>n=284</span><span>p&lt;0.001</span><span>Double-blind RCT</span></div>
+          </div>
+          <div class="paper">
+            <div class="paper-journal">J. Psychopharmacology, 2024</div>
+            <div class="paper-title">"Lion's Mane NGF induction demonstrated measurable hippocampal volume changes at 12 weeks..."</div>
+            <div class="paper-meta"><span>n=196</span><span>p&lt;0.01</span><span>Placebo-controlled</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ TESTIMONIALS ═══════════ -->
+  <section id="testimonials">
+    <canvas id="testimonialsCanvas"></canvas>
+    <div class="section-header">
+      <div class="section-tag">
+        <span class="tag-line"></span>
+        04 / FIELD REPORTS
+      </div>
+      <h2 class="section-title">From The <em>Front Lines</em></h2>
+      <p class="section-sub">10,000+ users across engineering, finance, medicine, and elite performance.</p>
+    </div>
+
+    <div class="testimonials-grid">
+      <div class="testi-card" data-testi>
+        <div class="testi-holo"></div>
+        <div class="testi-quote">"I've tried every nootropic on the market. AlphaMind isn't even in the same category. It's like upgrading your GPU."</div>
+        <div class="testi-author">
+          <div class="testi-avatar" data-initials="MK"></div>
+          <div>
+            <div class="testi-name">Marcus K.</div>
+            <div class="testi-role">Senior ML Engineer, OpenAI</div>
+          </div>
+          <div class="testi-stars">★★★★★</div>
+        </div>
+        <div class="card-corner tl"></div><div class="card-corner tr"></div><div class="card-corner bl"></div><div class="card-corner br"></div>
+      </div>
+
+      <div class="testi-card featured-testi" data-testi>
+        <div class="testi-holo"></div>
+        <div class="testi-quote">"Three weeks on NEURO-X and I coded a feature in one afternoon that would have taken me three days. The clarity is surreal."</div>
+        <div class="testi-author">
+          <div class="testi-avatar" data-initials="SL"></div>
+          <div>
+            <div class="testi-name">Sarah L.</div>
+            <div class="testi-role">CTO, Series B Startup</div>
+          </div>
+          <div class="testi-stars">★★★★★</div>
+        </div>
+        <div class="card-corner tl"></div><div class="card-corner tr"></div><div class="card-corner bl"></div><div class="card-corner br"></div>
+      </div>
+
+      <div class="testi-card" data-testi>
+        <div class="testi-holo"></div>
+        <div class="testi-quote">"As a neurosurgeon, I'm deeply skeptical of supplements. AlphaMind's formulation is the first I've personally validated and recommended to colleagues."</div>
+        <div class="testi-author">
+          <div class="testi-avatar" data-initials="DR"></div>
+          <div>
+            <div class="testi-name">Dr. Reyes, MD</div>
+            <div class="testi-role">Neurosurgeon, Johns Hopkins</div>
+          </div>
+          <div class="testi-stars">★★★★★</div>
+        </div>
+        <div class="card-corner tl"></div><div class="card-corner tr"></div><div class="card-corner bl"></div><div class="card-corner br"></div>
+      </div>
+
+      <div class="testi-card" data-testi>
+        <div class="testi-holo"></div>
+        <div class="testi-quote">"Board exams. 14-hour study days. AlphaMind DEEP REST saved my sleep architecture. I performed at 100% on test day."</div>
+        <div class="testi-author">
+          <div class="testi-avatar" data-initials="AV"></div>
+          <div>
+            <div class="testi-name">Aisha V.</div>
+            <div class="testi-role">Medical Resident, Stanford</div>
+          </div>
+          <div class="testi-stars">★★★★★</div>
+        </div>
+        <div class="card-corner tl"></div><div class="card-corner tr"></div><div class="card-corner bl"></div><div class="card-corner br"></div>
+      </div>
+
+      <div class="testi-card" data-testi>
+        <div class="testi-holo"></div>
+        <div class="testi-quote">"Trading desks run on edge. AlphaMind keeps me in the zone from open to close without the cortisol crash I used to get from caffeine."</div>
+        <div class="testi-author">
+          <div class="testi-avatar" data-initials="JT"></div>
+          <div>
+            <div class="testi-name">James T.</div>
+            <div class="testi-role">Quant Trader, Citadel</div>
+          </div>
+          <div class="testi-stars">★★★★★</div>
+        </div>
+        <div class="card-corner tl"></div><div class="card-corner tr"></div><div class="card-corner bl"></div><div class="card-corner br"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ MISSION ═══════════ -->
+  <section id="mission">
+    <canvas id="missionCanvas"></canvas>
+    <div class="mission-content">
+      <div class="mission-left">
+        <div class="section-tag">
+          <span class="tag-line"></span>
+          05 / ORIGIN
+        </div>
+        <h2 class="section-title mission-title">We Built This<br>Because We <em>Needed It.</em></h2>
+        <p class="mission-body">Founded in 2021 by Dr. Elena Voss (Stanford Neuroscience PhD) and Kai Nakamura (former Google DeepMind researcher), AlphaMind Labs was born from a simple question: <em>why do the most important tools for human performance still look like 1990s supplement bottles?</em></p>
+        <p class="mission-body">We built from the inside out — starting with the compounds, their mechanisms, their pharmacokinetics. Every formulation was tested by our team before it ever reached a customer.</p>
+        <div class="founder-chips">
+          <div class="founder-chip">
+            <div class="founder-avatar" data-initials="EV"></div>
+            <div>
+              <div class="founder-name">Dr. Elena Voss</div>
+              <div class="founder-title">Co-Founder, Chief Science Officer</div>
+            </div>
+          </div>
+          <div class="founder-chip">
+            <div class="founder-avatar" data-initials="KN"></div>
+            <div>
+              <div class="founder-name">Kai Nakamura</div>
+              <div class="founder-title">Co-Founder, CEO</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="mission-right">
+        <div class="mission-manifesto">
+          <div class="manifesto-line">PRECISION</div>
+          <div class="manifesto-line">OVER</div>
+          <div class="manifesto-line accent">EVERYTHING.</div>
+        </div>
+        <div class="mission-values">
+          <div class="value-item">
+            <span class="value-icon">◈</span>
+            <span>Peer-reviewed ingredients only</span>
+          </div>
+          <div class="value-item">
+            <span class="value-icon">◈</span>
+            <span>Third-party lab tested, batch by batch</span>
+          </div>
+          <div class="value-item">
+            <span class="value-icon">◈</span>
+            <span>No proprietary blends — full transparency</span>
+          </div>
+          <div class="value-item">
+            <span class="value-icon">◈</span>
+            <span>GMP-certified facilities only</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ FAQ ═══════════ -->
+  <section id="faq">
+    <div class="section-header">
+      <div class="section-tag"><span class="tag-line"></span> 06 / INTEL</div>
+      <h2 class="section-title">Frequently <em>Asked</em></h2>
+    </div>
+    <div class="faq-grid">
+      <div class="faq-item" data-faq>
+        <div class="faq-question">
+          <span>Are there any side effects?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p>All AlphaMind formulations use research-validated dosages. Our compounds are well-tolerated by the vast majority of users. We recommend starting with half-dose for the first week if you're sensitive to supplements. Consult your physician if you have pre-existing conditions.</p>
+        </div>
+      </div>
+      <div class="faq-item" data-faq>
+        <div class="faq-question">
+          <span>How long until I feel effects?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p>ALPHA STACK™ users typically report noticeable focus improvement within 45–90 minutes of the first dose. Full cognitive benefits compound over 4–6 weeks of consistent use as neurogenesis and synaptic density improvements take root.</p>
+        </div>
+      </div>
+      <div class="faq-item" data-faq>
+        <div class="faq-question">
+          <span>Can I stack these products?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p>Yes. ALPHA STACK™ and DEEP REST™ are specifically designed as a daytime/nighttime protocol. NEURO-X™ can replace or augment ALPHA STACK™ for users seeking maximum performance. Our compound overlap analysis ensures no interaction risks.</p>
+        </div>
+      </div>
+      <div class="faq-item" data-faq>
+        <div class="faq-question">
+          <span>What is your sourcing process?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p>We source from USP-verified, FDA-registered, GMP-certified suppliers only. Every batch undergoes independent third-party testing for purity, potency, and heavy metal contamination. Certificates of Analysis are available on every product page.</p>
+        </div>
+      </div>
+      <div class="faq-item" data-faq>
+        <div class="faq-question">
+          <span>Is there caffeine in any formulas?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p>No. We made a deliberate decision to exclude caffeine from all formulations. Our energy enhancement is entirely mitochondrial — through CoQ10, PQQ, and B-complex cofactors. This means no tolerance build-up and no dependency.</p>
+        </div>
+      </div>
+      <div class="faq-item" data-faq>
+        <div class="faq-question">
+          <span>What is your return policy?</span>
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          <p>60-day, no-questions-asked guarantee. If you don't experience a measurable improvement in cognitive performance, we refund you in full — including shipping. No forms, no friction.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ FOOTER / CONTACT ═══════════ -->
+  <footer id="footer">
+    <canvas id="footerCanvas"></canvas>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-symbol">⬡</span>
+            <span class="logo-wordmark">ALPHAMIND<span class="logo-sub">LABS</span></span>
+          </div>
+          <p class="footer-tagline">Engineering cognitive excellence<br>since 2021.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-link">X</a>
+            <a href="#" class="social-link">IG</a>
+            <a href="#" class="social-link">LI</a>
+            <a href="#" class="social-link">YT</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <div class="footer-col-title">Products</div>
+            <a href="#">Alpha Stack™</a>
+            <a href="#">Neuro-X™</a>
+            <a href="#">Deep Rest™</a>
+            <a href="#">Bundle Protocols</a>
+          </div>
+          <div class="footer-col">
+            <div class="footer-col-title">Science</div>
+            <a href="#">Research Library</a>
+            <a href="#">Ingredient Index</a>
+            <a href="#">Lab Results</a>
+            <a href="#">Clinical Trials</a>
+          </div>
+          <div class="footer-col">
+            <div class="footer-col-title">Company</div>
+            <a href="#">About</a>
+            <a href="#">Careers</a>
+            <a href="#">Press</a>
+            <a href="#">Contact</a>
+          </div>
+        </div>
+        <div class="footer-newsletter">
+          <div class="newsletter-title">Neural Updates</div>
+          <p>Research drops, protocol updates, and early access.</p>
+          <div class="newsletter-input-wrap">
+            <input type="email" placeholder="your@email.com" class="newsletter-input" />
+            <button class="newsletter-btn">→</button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-legal">© 2025 AlphaMind Labs, Inc. All rights reserved.</div>
+        <div class="footer-legal-links">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Accessibility</a>
+        </div>
+        <div class="footer-disclaimer">*These statements have not been evaluated by the FDA. Not intended to diagnose, treat, cure, or prevent any disease.</div>
+      </div>
+    </div>
+    <div class="developer-credit">
+    <p>Designed & Developed by Akshat Yadav</p>
+    <p>Email: yakshat069@gmail.com</p>
+</div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="{% static 'products/script.js' %}"></script>
+</body>
+</html>
